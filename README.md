@@ -1,3 +1,4 @@
+
 # Oral Capture (MERN)
 
 Mobile-first web app for screening staff: sign in with email + authenticator code, identify the visit (QR or chart number), pick the oral site and answer 3 questions, take a photo in-app, preview or retake it, and upload it. Capture tool only, no AI diagnosis, no patient name or demographics.
